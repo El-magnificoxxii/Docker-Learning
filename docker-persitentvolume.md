@@ -52,7 +52,7 @@ The access.log and error.log files still exist and the access log retains its co
 ![](Image/content.png) 
 
 ## Task 2 — Share Persistent Data Using a Docker Volume
-Goal is to deploy two simple application containers that share data through a Docker Volume. Verify that the data remains after both containers are removed and recreated.
+Goal is to deploy two simple application containers that share data through a Docker Volume. 
 
 1. create the backened and frontend folders
    
